@@ -25,58 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mit-20261123-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
-DTSTART;TZID=America/New_York:20261123T060000
-DTEND;TZID=America/New_York:20261123T230000
-SUMMARY:MIT Z Center rec swim (4-24 lanes)
-LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-6:15am: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n6:15am-7:30am: 18 lanes (Competition 4\, Dive Well 8\, Teaching 6)\n7:30am-7:45am: 14 lanes (Competition 4\, Dive Well 4\, Teaching 6)\n7:45am-9am: 10 lanes (Competition 4\, Dive Well 0\, Teaching 6)\n9am-12pm: 16 lanes (Competition 10\, Dive Well 0\, Teaching 6)\n12pm-1:15pm: 11 lanes (Competition 5\, Dive Well 0\, Teaching 6)\n1:15pm-3pm: 16 lanes (Competition 10\, Dive Well 0\, Teaching 6)\n3pm-4pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n4pm-5pm: 22 lanes (Competition 8\, Dive Well 8\, Teaching 6)\n5pm-5:30pm: 6 lanes (Competition 0\, Dive Well 0\, Teaching 6)\n5:30pm-7pm: 4 lanes (Competition 0\, Dive Well 0\, Teaching 4)\n7pm-7:15pm: 17 lanes (Competition 5\, Dive Well 8\, Teaching 4)\n7:15pm-7:30pm: 13 lanes (Competition 5\, Dive Well 4\, Teaching 4)\n7:30pm-9pm: 15 lanes (Competition 5\, Dive Well 4\, Teaching 6)\n9pm-11pm: 10 lanes (Competition 10\, Dive Well 0\, Teaching 0)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20261124-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
-DTSTART;TZID=America/New_York:20261124T060000
-DTEND;TZID=America/New_York:20261124T230000
-SUMMARY:MIT Z Center rec swim (6-24 lanes)
-LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-7am: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n7am-9am: 10 lanes (Competition 4\, Dive Well 0\, Teaching 6)\n9am-3pm: 16 lanes (Competition 10\, Dive Well 0\, Teaching 6)\n3pm-4pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n4pm-4:30pm: 22 lanes (Competition 8\, Dive Well 8\, Teaching 6)\n4:30pm-4:45pm: 12 lanes (Competition 0\, Dive Well 8\, Teaching 4)\n4:45pm-5pm: 14 lanes (Competition 0\, Dive Well 8\, Teaching 6)\n5pm-7pm: 6 lanes (Competition 0\, Dive Well 0\, Teaching 6)\n7pm-7:15pm: 14 lanes (Competition 0\, Dive Well 8\, Teaching 6)\n7:15pm-8:15pm: 15 lanes (Competition 5\, Dive Well 4\, Teaching 6)\n8:15pm-8:30pm: 14 lanes (Competition 10\, Dive Well 4\, Teaching 0)\n8:30pm-9pm: 18 lanes (Competition 10\, Dive Well 8\, Teaching 0)\n9pm-11pm: 10 lanes (Competition 10\, Dive Well 0\, Teaching 0)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20261125-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
-DTSTART;TZID=America/New_York:20261125T060000
-DTEND;TZID=America/New_York:20261125T180000
-SUMMARY:MIT Z Center rec swim (6-24 lanes)
-LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-7am: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n7am-8:30am: 10 lanes (Competition 4\, Dive Well 0\, Teaching 6)\n8:30am-9am: 6 lanes (Competition 0\, Dive Well 0\, Teaching 6)\n9am-11:15am: 14 lanes (Competition 0\, Dive Well 8\, Teaching 6)\n11:15am-11:30am: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n11:30am-12pm: 16 lanes (Competition 10\, Dive Well 0\, Teaching 6)\n12pm-1:15pm: 11 lanes (Competition 5\, Dive Well 0\, Teaching 6)\n1:15pm-3pm: 16 lanes (Competition 10\, Dive Well 0\, Teaching 6)\n3pm-4:30pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n4:30pm-6pm: 16 lanes (Competition 10\, Dive Well 0\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20261128-zcenter-540@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
-DTSTART;TZID=America/New_York:20261128T090000
-DTEND;TZID=America/New_York:20261128T160000
-SUMMARY:MIT Z Center rec swim (13-24 lanes)
-LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n9am-11am: 13 lanes (Competition 0\, Dive Well 7\, Teaching 6)\n11am-12pm: 23 lanes (Competition 10\, Dive Well 7\, Teaching 6)\n12pm-12:30pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n12:30pm-4pm: 14 lanes (Competition 0\, Dive Well 8\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20261129-zcenter-540@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
-DTSTART;TZID=America/New_York:20261129T090000
-DTEND;TZID=America/New_York:20261129T160000
-SUMMARY:MIT Z Center rec swim (14-24 lanes)
-LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n9am-12:30pm: 14 lanes (Competition 0\, Dive Well 8\, Teaching 6)\n12:30pm-4pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mit-20261130-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261130T060000
 DTEND;TZID=America/New_York:20261130T230000
 SUMMARY:MIT Z Center rec swim (5-24 lanes)
@@ -86,7 +36,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261201-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261201T060000
 DTEND;TZID=America/New_York:20261201T230000
 SUMMARY:MIT Z Center rec swim (4-24 lanes)
@@ -96,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261202-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261202T060000
 DTEND;TZID=America/New_York:20261202T230000
 SUMMARY:MIT Z Center rec swim (4-24 lanes)
@@ -106,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261203-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261203T060000
 DTEND;TZID=America/New_York:20261203T230000
 SUMMARY:MIT Z Center rec swim (6-24 lanes)
@@ -116,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261204-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261204T060000
 DTEND;TZID=America/New_York:20261204T210000
 SUMMARY:MIT Z Center rec swim (6-24 lanes)
@@ -126,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261204-zcenter-1290@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261204T213000
 DTEND;TZID=America/New_York:20261204T230000
 SUMMARY:MIT Z Center rec swim (10 lanes)
@@ -136,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261205-zcenter-420@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261205T070000
 DTEND;TZID=America/New_York:20261205T210000
 SUMMARY:MIT Z Center rec swim (6-24 lanes)
@@ -146,7 +96,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261206-zcenter-540@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261206T090000
 DTEND;TZID=America/New_York:20261206T210000
 SUMMARY:MIT Z Center rec swim (6 lanes)
@@ -156,7 +106,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261206-zcenter-1290@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261206T213000
 DTEND;TZID=America/New_York:20261206T230000
 SUMMARY:MIT Z Center rec swim (10 lanes)
@@ -166,7 +116,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261207-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261207T060000
 DTEND;TZID=America/New_York:20261207T230000
 SUMMARY:MIT Z Center rec swim (5-24 lanes)
@@ -176,7 +126,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261208-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261208T060000
 DTEND;TZID=America/New_York:20261208T230000
 SUMMARY:MIT Z Center rec swim (10-24 lanes)
@@ -186,7 +136,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261209-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261209T060000
 DTEND;TZID=America/New_York:20261209T201500
 SUMMARY:MIT Z Center rec swim (5-24 lanes)
@@ -196,7 +146,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261209-zcenter-1230@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261209T203000
 DTEND;TZID=America/New_York:20261209T230000
 SUMMARY:MIT Z Center rec swim (5-10 lanes)
@@ -206,7 +156,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261210-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261210T060000
 DTEND;TZID=America/New_York:20261210T230000
 SUMMARY:MIT Z Center rec swim (6-24 lanes)
@@ -216,7 +166,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261211-zcenter-360@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261211T060000
 DTEND;TZID=America/New_York:20261211T230000
 SUMMARY:MIT Z Center rec swim (3-24 lanes)
@@ -226,7 +176,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261212-zcenter-420@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261212T070000
 DTEND;TZID=America/New_York:20261212T210000
 SUMMARY:MIT Z Center rec swim (3-24 lanes)
@@ -236,7 +186,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261213-zcenter-540@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261213T090000
 DTEND;TZID=America/New_York:20261213T230000
 SUMMARY:MIT Z Center rec swim (3-24 lanes)
@@ -246,7 +196,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261219-zcenter-420@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261219T070000
 DTEND;TZID=America/New_York:20261219T210000
 SUMMARY:MIT Z Center rec swim (16-24 lanes)
@@ -256,12 +206,62 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20261220-zcenter-540@harvard-pool-calendar
-DTSTAMP:20261124T222418Z
+DTSTAMP:20261201T015834Z
 DTSTART;TZID=America/New_York:20261220T090000
 DTEND;TZID=America/New_York:20261220T230000
 SUMMARY:MIT Z Center rec swim (24 lanes)
 LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
 DESCRIPTION:Open Rec Swim lanes:\n9am-11pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-20261221-zcenter-540@harvard-pool-calendar
+DTSTAMP:20261201T015834Z
+DTSTART;TZID=America/New_York:20261221T090000
+DTEND;TZID=America/New_York:20261221T160000
+SUMMARY:MIT Z Center rec swim (24 lanes)
+LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
+DESCRIPTION:Open Rec Swim lanes:\n9am-4pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-20261222-zcenter-540@harvard-pool-calendar
+DTSTAMP:20261201T015834Z
+DTSTART;TZID=America/New_York:20261222T090000
+DTEND;TZID=America/New_York:20261222T160000
+SUMMARY:MIT Z Center rec swim (24 lanes)
+LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
+DESCRIPTION:Open Rec Swim lanes:\n9am-4pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-20261223-zcenter-540@harvard-pool-calendar
+DTSTAMP:20261201T015834Z
+DTSTART;TZID=America/New_York:20261223T090000
+DTEND;TZID=America/New_York:20261223T160000
+SUMMARY:MIT Z Center rec swim (24 lanes)
+LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
+DESCRIPTION:Open Rec Swim lanes:\n9am-4pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-20261226-zcenter-540@harvard-pool-calendar
+DTSTAMP:20261201T015834Z
+DTSTART;TZID=America/New_York:20261226T090000
+DTEND;TZID=America/New_York:20261226T160000
+SUMMARY:MIT Z Center rec swim (24 lanes)
+LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
+DESCRIPTION:Open Rec Swim lanes:\n9am-4pm: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mit-20261227-zcenter-540@harvard-pool-calendar
+DTSTAMP:20261201T015834Z
+DTSTART;TZID=America/New_York:20261227T090000
+DTEND;TZID=America/New_York:20261227T160000
+SUMMARY:MIT Z Center rec swim (18-24 lanes)
+LOCATION:MIT Zesiger Center\, 120 Vassar St\, Cambridge\, MA
+DESCRIPTION:Open Rec Swim lanes:\n9am-9:45am: 24 lanes (Competition 10\, Dive Well 8\, Teaching 6)\n9:45am-12:15pm: 18 lanes (Competition 10\, Dive Well 8\, Teaching 0)\n12:15pm-4pm: 22 lanes (Competition 10\, Dive Well 8\, Teaching 4)\n\nSource: https://www.mitrecsports.com/pool-schedule-z/?week=1
 TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR
