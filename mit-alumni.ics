@@ -25,78 +25,8 @@ RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mit-20270104-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
-DTSTART;TZID=America/New_York:20270104T060000
-DTEND;TZID=America/New_York:20270104T210000
-SUMMARY:MIT Alumni Pool rec swim (3-9 lanes)
-LOCATION:MIT Alumni Pool\, 32 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-7:30pm: 9 lanes (Teaching 3\, Lap 6)\n7:30pm-9pm: 3 lanes (Teaching 3\, Lap 0)\n\nSource: https://www.mitrecsports.com/pool-schedule-aw/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20270105-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
-DTSTART;TZID=America/New_York:20270105T060000
-DTEND;TZID=America/New_York:20270105T113000
-SUMMARY:MIT Alumni Pool rec swim (9 lanes)
-LOCATION:MIT Alumni Pool\, 32 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-11:30am: 9 lanes (Teaching 3\, Lap 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-aw/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20270105-alumnipool-780@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
-DTSTART;TZID=America/New_York:20270105T130000
-DTEND;TZID=America/New_York:20270105T210000
-SUMMARY:MIT Alumni Pool rec swim (6-9 lanes)
-LOCATION:MIT Alumni Pool\, 32 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n1pm-4pm: 9 lanes (Teaching 3\, Lap 6)\n4pm-5:30pm: 8 lanes (Teaching 3\, Lap 5)\n5:30pm-6:45pm: 9 lanes (Teaching 3\, Lap 6)\n6:45pm-9pm: 6 lanes (Teaching 3\, Lap 3)\n\nSource: https://www.mitrecsports.com/pool-schedule-aw/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20270106-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
-DTSTART;TZID=America/New_York:20270106T060000
-DTEND;TZID=America/New_York:20270106T210000
-SUMMARY:MIT Alumni Pool rec swim (3-9 lanes)
-LOCATION:MIT Alumni Pool\, 32 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-7:30pm: 9 lanes (Teaching 3\, Lap 6)\n7:30pm-9pm: 3 lanes (Teaching 3\, Lap 0)\n\nSource: https://www.mitrecsports.com/pool-schedule-aw/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20270107-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
-DTSTART;TZID=America/New_York:20270107T060000
-DTEND;TZID=America/New_York:20270107T113000
-SUMMARY:MIT Alumni Pool rec swim (9 lanes)
-LOCATION:MIT Alumni Pool\, 32 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-11:30am: 9 lanes (Teaching 3\, Lap 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-aw/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20270107-alumnipool-780@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
-DTSTART;TZID=America/New_York:20270107T130000
-DTEND;TZID=America/New_York:20270107T210000
-SUMMARY:MIT Alumni Pool rec swim (6-9 lanes)
-LOCATION:MIT Alumni Pool\, 32 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n1pm-4pm: 9 lanes (Teaching 3\, Lap 6)\n4pm-5:30pm: 8 lanes (Teaching 3\, Lap 5)\n5:30pm-6:45pm: 9 lanes (Teaching 3\, Lap 6)\n6:45pm-9pm: 6 lanes (Teaching 3\, Lap 3)\n\nSource: https://www.mitrecsports.com/pool-schedule-aw/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mit-20270108-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
-DTSTART;TZID=America/New_York:20270108T060000
-DTEND;TZID=America/New_York:20270108T210000
-SUMMARY:MIT Alumni Pool rec swim (9 lanes)
-LOCATION:MIT Alumni Pool\, 32 Vassar St\, Cambridge\, MA
-DESCRIPTION:Open Rec Swim lanes:\n6am-9pm: 9 lanes (Teaching 3\, Lap 6)\n\nSource: https://www.mitrecsports.com/pool-schedule-aw/?week=1
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mit-20270111-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
+DTSTAMP:20261221T210343Z
 DTSTART;TZID=America/New_York:20270111T060000
 DTEND;TZID=America/New_York:20270111T210000
 SUMMARY:MIT Alumni Pool rec swim (3-9 lanes)
@@ -106,7 +36,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20270112-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
+DTSTAMP:20261221T210343Z
 DTSTART;TZID=America/New_York:20270112T060000
 DTEND;TZID=America/New_York:20270112T113000
 SUMMARY:MIT Alumni Pool rec swim (9 lanes)
@@ -116,7 +46,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20270112-alumnipool-780@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
+DTSTAMP:20261221T210343Z
 DTSTART;TZID=America/New_York:20270112T130000
 DTEND;TZID=America/New_York:20270112T210000
 SUMMARY:MIT Alumni Pool rec swim (6-9 lanes)
@@ -126,7 +56,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20270113-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
+DTSTAMP:20261221T210343Z
 DTSTART;TZID=America/New_York:20270113T060000
 DTEND;TZID=America/New_York:20270113T210000
 SUMMARY:MIT Alumni Pool rec swim (3-9 lanes)
@@ -136,7 +66,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20270114-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
+DTSTAMP:20261221T210343Z
 DTSTART;TZID=America/New_York:20270114T060000
 DTEND;TZID=America/New_York:20270114T113000
 SUMMARY:MIT Alumni Pool rec swim (7-9 lanes)
@@ -146,7 +76,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20270114-alumnipool-780@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
+DTSTAMP:20261221T210343Z
 DTSTART;TZID=America/New_York:20270114T130000
 DTEND;TZID=America/New_York:20270114T210000
 SUMMARY:MIT Alumni Pool rec swim (6-9 lanes)
@@ -156,7 +86,7 @@ TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:mit-20270115-alumnipool-360@harvard-pool-calendar
-DTSTAMP:20261221T053640Z
+DTSTAMP:20261221T210343Z
 DTSTART;TZID=America/New_York:20270115T060000
 DTEND;TZID=America/New_York:20270115T210000
 SUMMARY:MIT Alumni Pool rec swim (9 lanes)
